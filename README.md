@@ -1,5 +1,5 @@
  # 💫 About Me:
-👨‍💻 2nd Year AI & Data Science Student | Matoshri College of Engineering<br>💻 Programming: C++ | Python<br>📊 Learning Machine Learning , Data Science & frontend and Backend developments <br><br><br><br>🌐 Socials: 
+👨‍💻 2nd Year AI & Data Science Student | Matoshri College of Engineering<br>💻 Programming: C++ , HTML , CSS | Python<br>📊 Learning Machine Learning , Data Science & Machine Learning Gen AI  <br><br><br><br>🌐 Socials: 
 
 
 ## 🌐 Socials:
